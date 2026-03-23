@@ -1,0 +1,79 @@
+#theBtn {
+    display: none;
+}
+
+#theNav {
+    background-color: $secondaryColor;
+    display: flex;
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+
+    li {
+        position: relative;
+        border-right: 1px solid rgba(31, 31, 31, 0.12);
+    }
+
+    li a {
+        display: block;
+        padding: .95rem 1.25rem;
+        font-size: .95rem;
+        font-weight: $normalWeight;
+        letter-spacing: 0.3px;
+        color: $text-muted;
+        text-decoration: none;
+        line-height: 1.2;
+        transition: background-color 0.3s ease, color 0.3s ease;
+    }
+
+    li a:hover {
+        background-color: $accentColor;
+        color: $text-dark;
+    }
+
+    li.active a {
+        background-color: $primaryColor;
+        color: $text-muted;
+        font-weight: 600;
+    }
+
+    li.parent>a::after {
+        content: "\25BC";
+        font-size: .7rem;
+        color: $text-muted;
+        margin-left: .5rem;
+    }
+
+    li ul {
+        position: absolute;
+        top: 100%;
+        left: -999rem;
+        background-color: $secondaryColor;
+        list-style-type: none;
+        padding: 0;
+        margin: 0;
+        min-width: 220px;
+        z-index: 10;
+    }
+
+    li ul li {
+        border-right: none;
+        border-top: 1px solid rgba(31, 31, 31, 0.12);
+    }
+
+    li:hover ul {
+        left: 0;
+    }
+}
+
+.slide-text h2 {
+    font-size: 1.6rem;
+}
+
+.slide-text p {
+    font-size: 1rem;
+}
+
+.hero-btn {
+    font-size: 1rem;
+}

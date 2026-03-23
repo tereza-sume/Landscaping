@@ -1,0 +1,70 @@
+#theBtn {
+    border: none;
+    background-color: $highlightColor;
+    font-size: 2rem;
+    color: $text-dark;
+    width: 44px;
+    height: 44px;
+    cursor: pointer;
+    border-radius: 8px;
+
+    &::before {
+        content: "\2630";
+    }
+
+    &.open::before {
+        content: "\2715";
+        font-size: 1.6rem;
+    }
+}
+
+#theNav {
+    background-color: $secondaryColor;
+    height: 0;
+    overflow: hidden;
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+
+    &.open {
+        height: auto;
+    }
+}
+
+#theNav li a {
+    display: block;
+    padding: .75rem 2vw;
+    font-size: 14px;
+    color: $text-muted;
+    text-decoration: none;
+    border-top: 1px solid rgba(31, 31, 31, 0.15);
+}
+
+#theNav li.active a {
+    background-color: $primaryColor;
+    color: $text-muted;
+}
+
+#theNav li a:hover {
+    background-color: $accentColor;
+    color: $text-dark;
+}
+
+.parent>a::after {
+    content: "\25BC";
+    font-size: .75rem;
+    color: $text-dark;
+    float: right;
+}
+
+.parent ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    background-color: $secondaryColor;
+    display: none;
+}
+
+.parent.open ul {
+    display: block;
+}

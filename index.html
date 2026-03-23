@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <title>Leaflet Landscaping</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" type="text/css" media="screen" href="css/styles.min.css">
+
+  <!-- Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans:wght@300;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" sizes="32x32" href="images/favorite-icon.png">
+
+</head>
+
+<body>
+  <div id="headerWrapper">
+    <header>
+      <img src="images/logo1x.png" alt="logo">
+      <span>Leaflet Landscaping</span>
+      <button id="theBtn"></button>
+    </header>
+  </div><!-- end header wrapper -->
+
+
+
+  <div id="navWrapper">
+    <nav>
+      <ul id="theNav">
+        <li><a href="#">Our Work</a></li>
+
+        <li class="parent">
+          <a href="#">Services</a>
+          <ul>
+            <li><a href="#">Lawn Care</a></li>
+            <li><a href="#">Garden Design</a></li>
+            <li><a href="#">Tree & Shrub Care</a></li>
+          </ul>
+        </li>
+
+        <li><a href="#">About</a></li>
+
+        <li class="parent">
+          <a href="#">Our Team</a>
+          <ul>
+            <li><a href="#">Design Team</a></li>
+            <li><a href="#">Maintenance Team</a></li>
+            <li><a href="#">Installation Team</a></li>
+          </ul>
+        </li>
+
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+  </div> <!-- end nav wrapper -->
+
+  <div id="mainWrapper">
+    <main>
+      <!-- Slider main container -->
+      <div class="swiper">
+        <div class="swiper-wrapper">
+
+          <div class="swiper-slide">
+            <picture>
+              <source srcset="images/sliderA-small.webp" media="(max-width: 400px)">
+              <source srcset="images/sliderA-medium.webp" media="(max-width: 800px)">
+              <img src="images/sliderA-large.webp" alt="Slider Image A" width="16" height="5">
+            </picture>
+            <div class="slide-text">
+              <h2>Beautiful Outdoor Spaces</h2>
+              <p>Professional landscaping design and maintenance to keep your yard healthy, welcoming, and full of life.
+              </p>
+              <a href="#" class="hero-btn">Book Today</a>
+            </div>
+          </div>
+
+          <div class="swiper-slide">
+            <picture>
+              <source srcset="images/sliderB-small.webp" media="(max-width: 400px)">
+              <source srcset="images/sliderB-medium.webp" media="(max-width: 800px)">
+              <img src="images/sliderB-large.webp" alt="Slider Image B" width="16" height="5">
+            </picture>
+            <div class="slide-text">
+              <h2>Beautiful Outdoor Spaces</h2>
+              <p>Professional landscaping design and maintenance to keep your yard healthy, welcoming, and full of life.
+              </p>
+              <a href="#" class="hero-btn">Book Today</a>
+            </div>
+          </div>
+
+          <div class="swiper-slide">
+            <picture>
+              <source srcset="images/sliderC-small.webp" media="(max-width: 400px)">
+              <source srcset="images/sliderC-medium.webp" media="(max-width: 800px)">
+              <img src="images/sliderC-large.webp" alt="Slider Image C" width="16" height="5">
+            </picture>
+            <div class="slide-text">
+              <h2>Beautiful Outdoor Spaces</h2>
+              <p>Professional landscaping design and maintenance to keep your yard healthy, welcoming, and full of life.
+              </p>
+              <a href="#" class="hero-btn">Book Today</a>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="swiper-pagination"></div>
+        <div class="swiper-scrollbar"></div>
+      </div>
+      <!---Services Section-->
+      <div class="services">
+        <div class="card">
+          <img class="card-img-top" src="images/card1.webp" alt="Lawn care service" width="400" height="250">
+          <div class="card-body">
+            <h5 class="card-title">Lawn Care</h5>
+            <p class="card-text">Keep your yard healthy and green with regular mowing, trimming, edging, and seasonal
+              maintenance.</p>
+            <a href="#" class="card-btn">Learn More</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <img class="card-img-top" src="images/card2.webp" alt="Garden design service" width="400" height="250">
+          <div class="card-body">
+            <h5 class="card-title">Garden Design</h5>
+            <p class="card-text">Add beauty and color to your outdoor space with custom flower beds, plants, and
+              decorative landscaping.</p>
+            <a href="#" class="card-btn">Learn More</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <img class="card-img-top" src="images/card3.webp" alt="Tree and shrub care service" width="400" height="250">
+          <div class="card-body">
+            <h5 class="card-title">Tree &amp; Shrub Care</h5>
+            <p class="card-text">Protect and shape your landscape with expert pruning, trimming, and care for trees and
+              shrubs.</p>
+            <a href="#" class="card-btn">Learn More</a>
+          </div>
+
+        </div>
+        <div class="card">
+          <img class="card-img-top" src="images/card4.webp" alt="Seasonal cleanup service" width="400" height="250">
+          <div class="card-body">
+            <h5 class="card-title">Seasonal Cleanup</h5>
+            <p class="card-text">We clean up leaves, branches, and yard debris to keep your landscape neat, fresh, and
+              ready for the season.</p>
+            <a href="#" class="card-btn">Learn More</a>
+          </div>
+        </div>
+
+      </div>
+      <!-- Testimonials Section -->
+      <h1 class="testimonial-title">What Our Customers Say</h1>
+      <section class="testimonials">
+        <div class="testimonial-card">
+          <div class="testimonial-header">
+            <img src="images/customer1.webp" alt="James Johnson" width="80" height="80">
+            <div class="testimonial-info">
+              <h4>James Johnson</h4>
+              <p>Homeowner</p>
+              <div class="stars">★★★★★</div>
+            </div>
+          </div>
+          <p class="testimonial-text">
+            "So happy with the results. The team was friendly, fast, and made our yard look great."
+          </p>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="testimonial-header">
+            <img src="images/customer2.webp" alt="Sarah Collins" width="80" height="80">
+            <div class="testimonial-info">
+              <h4>Sarah Collins</h4>
+              <p>Homeowner</p>
+              <div class="stars">★★★★★</div>
+            </div>
+          </div>
+          <p class="testimonial-text">
+            "Leaflet Landscaping did an amazing job with our yard. Everything looks clean, fresh, and beautiful."
+          </p>
+          </p>
+        </div>
+      </section>
+
+  </div>
+  </main>
+  </div><!-- end main wrapper -->
+
+  <div id="footerWrapper">
+    <footer>
+      <p class="legal">Copyright &copy; <span id="year">x</span> &bull; Leaflet Landscaping. All rights reserved.
+        <a href="#">Privacy Policy</a> | <a href="#">Terms of Use</a>
+      </p>
+    </footer>
+  </div> <!-- end footer wrapper -->
+
+  <!-- JavaScript -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+  <script src="js/scripts.js"></script>
+
+</body>
+
+</html>
